@@ -24,7 +24,7 @@
 8. [2026-10-11: Making some md for the github repo](#2026-10-11-making-some-md-for-the-github-repo)
 9. [2026-10-11: I reduced the price of the project beacouse i had like 20 min left of work so i can submit the project and i tried to lower the price. And it worked!!](#2026-10-11-i-reduced-the-price-of-the-project-beacouse-i-had)
 10. [2026-10-25: Work session](#2026-10-25-work-session)
-11. [2026-12-03: Work session](#2026-12-03-work-session)
+11. [2026-12-03: I started soldering the starbie project. As you can see on the lapse, my soldering skill is the worst one you've ever seen :(](#2026-12-03-i-started-soldering-the-starbie-project-as-you-ca)
 
 ## Design
 
@@ -120,8 +120,11 @@ I reduced the price of the project beacouse i had like 20 min left of work so i 
 
 ## Build
 
-### 2026-12-03: Work session
+### 2026-12-03: I started soldering the starbie project. As you can see on the lapse, my soldering skill is the worst one you've ever seen :(
 
 **0.33h**
+
+I started soldering the starbie project. As you can see on the lapse, my soldering skill is the worst one you've ever seen :( 
+I think i'll have to start practicing to get better doing it.
 
 [Timelapse](https://lookout.hackclub.com/api/media/6e17c305-75ec-4f0a-b3fc-df3f425c1942/video.mp4)
